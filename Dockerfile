@@ -1,4 +1,4 @@
-FROM nextcloud:35.0.3
+FROM nextcloud:35.0.4
 
 RUN apt-get update -yq \
  && apt-get install -yq --no-install-recommends \
